@@ -1,0 +1,7 @@
+{
+  "name": "dot-js",
+  "version": "0.1.0",
+  "description": "A minimal educational frontend framework built with pure JavaScript and ES Modules.",
+  "type": "module",
+  "private": true
+}
